@@ -1,0 +1,19 @@
+### Detailed Image Description
+
+A minimalist, square (1:1 aspect ratio) graphic design featuring bold, stacked white typography centered against a solid, vibrant red background matching the crimson red of the Chilean flag (#D52B1E). 
+Set in the heavy, condensed sans-serif Impact typeface, the text is arranged in two centered rows with generous red margin surrounding the entire text block:
+
+Top Row: Reads "useR!" in mixed casing—starting with lowercase letters "u", "s", and "e", followed by a capital "R" and an exclamation mark ("!"). 
+This top line is sized slightly larger than the numerals beneath it.
+
+Bottom Row: Directly aligned underneath reads "2027" in matching white Impact numerals.
+
+The design is completely flat and crisp with sharp edges, no gradients, no drop shadows, and no additional decorative elements, giving high visual contrast between the pure white lettering and the solid red canvas.
+
+### Image Generation Prompt
+
+Flat, front-facing, full-bleed square graphic design (1:1 aspect ratio) on a solid Chilean flag red background (#D52B1E). 
+Centered on the canvas with generous red margin all around is stacked bold white typography in Impact font. 
+The top line reads exactly "useR!" with lowercase 'u', lowercase 's', lowercase 'e', uppercase 'R', and an exclamation mark '!', slightly larger than the bottom line. 
+Directly underneath on the second line is "2027" in white Impact font. 
+Clean crisp vector-style text with no drop shadows or textures. Render this imag3

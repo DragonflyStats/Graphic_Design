@@ -1,0 +1,37 @@
+> Image Generation Prompt:
+
+> A flat, front-facing, full-bleed minimalist typographic graphic designed in a tall vertical 1:2 aspect ratio (one unit wide by two units high). The entire background is a plain, solid, pure white (#FFFFFF) with no borders, drop shadows, textures, or decorative elements. All text is rendered in solid black (#000000) using a clean, classic Courier monospace font, left-aligned along a consistent left margin and positioned in the upper half of the tall vertical canvas, leaving generous blank white space filling the lower half.
+
+> At the top-left of the canvas, the main title is stacked across two lines in very large, bold Courier font:
+
+> Call for
+
+> Proposals
+
+> Below the title, separated by a moderate vertical gap, is the first date block rendered in regular-weight Courier font at a medium-large, uniform size across both lines:
+
+> CFP Open
+
+> 15th December 2026
+
+> Below the first date block, separated by another moderate vertical gap, is the second date block rendered in the exact same regular-weight Courier font and uniform size:
+
+> CFP Closed
+
+> 30th January 2027
+
+> The lower ~45% of the vertical frame remains completely empty white space. Render only the exact text specified above, with clean alignment, crisp letterforms, and no additional words, symbols, or graphics.
+
+>
+
+Quick Levers You Can Tweak in This Prompt
+
+* Alignment: Change "left-aligned along a consistent left margin" to "centered horizontally" if you want everything symmetrical.
+
+* Spacing / Whitespace: Adjust "positioned in the upper half... leaving generous blank white space filling the lower half" to "evenly distributed from top to bottom" if you want it to fill the whole vertical frame instead of sitting at the top.
+
+* Hierarchy & Weight: Change "regular-weight Courier font at a medium-large, uniform size across both lines" to make "CFP Open" / "CFP Closed" bold or slightly larger/smaller than the dates underneath.
+
+* Date Formatting: Swap "15th December 2026" for "15 December 2026" or "Dec 15, 2026" depending on how tight you want the line width to be.
+
+Render this image

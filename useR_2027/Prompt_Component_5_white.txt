@@ -1,0 +1,18 @@
+## Detailed Image Description (Black & White Variant)
+
+A minimalist, square (1:1 aspect ratio) graphic design featuring bold, stacked solid black typography (#000000) centered against a plain, solid pure white background (#FFFFFF). Set in the heavy, condensed sans-serif Impact typeface, the text is arranged in two centered rows with a generous white margin surrounding the entire text block:
+
+* **Top Row:** Reads "useR!" in mixed casing—starting with lowercase letters "u", "s", and "e", followed by a capital "R" and an exclamation mark ("!"). This top line is sized slightly larger than the numerals beneath it.
+* **Bottom Row:** Directly aligned underneath reads "2027" in matching black Impact numerals.
+
+The design is completely flat and crisp with sharp edges, no gradients, no drop shadows, no textures, and no additional decorative elements, creating high visual contrast between the pure black lettering and the solid white canvas.
+
+---
+
+## Image Generation Prompt
+
+> Flat, front-facing, full-bleed square graphic design (1:1 aspect ratio) on a solid pure white background (#FFFFFF). Centered on the canvas with generous white margin all around is stacked bold solid black typography (#000000) in Impact font. The top line reads "useR!" with lowercase 'u', lowercase 's', lowercase 'e', uppercase 'R', and an exclamation mark '!', slightly larger than the bottom line. Directly underneath on the second line is "2027" in black Impact font. Clean crisp vector-style text with no drop shadows, gradients, or textures.
+
+---
+
+Would you like to generate this image or adjust any of the sizing or margin proportions?
